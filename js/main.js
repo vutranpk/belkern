@@ -357,7 +357,7 @@
     arabica: {
       title: 'Coffee Beans (Arabica & Robusta)',
       botanical: 'Coffea Arabica (Catimor, Typica, Bourbon)',
-      origin: 'Highland Cooperatives (1,450m–1,650m MSL)',
+      origin: 'Highland Origin Partners (1,450m–1,650m MSL)',
       grade: 'Grade 1 · Specialty & Commercial (Screen 18/16)',
       moq: "1 x 20' FCL (19.2 MT / 320 Bags)",
       eudr: '100% Polygon Mapped & Traceable',
@@ -376,7 +376,7 @@
     pepper: {
       title: 'Black Pepper (Steam Sterilized & FAQ)',
       botanical: 'Piper Nigrum L.',
-      origin: 'Audited Pepper Cooperatives & Processing Plants',
+      origin: 'Audited Origin Pepper Processing Plants',
       grade: 'ASTA Cleaned · 500–570 g/l · Steam Sterilized',
       moq: "1 x 20' FCL (15.0 – 16.5 MT)",
       eudr: 'Zero-Deforestation & Full Farm-Gate Traceability',
@@ -416,7 +416,7 @@
     cinnamon: {
       title: 'Cassia Cinnamon (Split & Tube Quills)',
       botanical: 'Cinnamomum Cassia Presl',
-      origin: 'Audited Highland Agroforestry Cooperatives',
+      origin: 'Audited Highland Agroforestry Partners',
       grade: 'Split, Cigarette Tubes & Broken (Export Grade)',
       moq: "1 x 20' FCL (8.5 MT) / 40' HC (18.0 MT)",
       eudr: 'Sustainable Agroforestry Traceable',
@@ -573,7 +573,7 @@
           <div class="text-right text-[9px] leading-relaxed text-slate-800">
             <p class="font-black text-slate-950 text-[11.5px] tracking-tight uppercase">Belkern GmbH</p>
             <p class="font-medium text-slate-900">Melsunger Straße 15 · 60389 Frankfurt am Main, Germany</p>
-            <p class="font-medium text-slate-900">Amtsgericht Frankfurt am Main: <strong class="text-slate-950 font-black">HRB 99468</strong> · USt-IdNr.: <strong class="text-slate-950 font-black">DE 298 174 135</strong></p>
+            <p class="font-medium text-slate-900">District Court Frankfurt am Main: <strong class="text-slate-950 font-black">HRB 99468</strong> · VAT ID: <strong class="text-slate-950 font-black">DE 298 174 135</strong></p>
             <p class="text-slate-800 font-bold">mail@belkern.com · +49 69 97 76 16 68 / +49 69 97 76 16 69 · www.belkern.com</p>
           </div>
         </div>
