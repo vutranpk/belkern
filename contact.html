@@ -1215,7 +1215,6 @@
     function activateContactIntent(intentType) {
       const rfqSection = document.getElementById('rfq');
       const formContainer = document.getElementById('inquiryFormContainer');
-      const sampleToggle = document.getElementById('sampleRequestToggle');
       const notesInput = document.getElementById('notesInput');
 
       if (rfqSection) {
@@ -1226,19 +1225,7 @@
         formContainer.classList.add('ring-2', 'ring-brand-gold');
         setTimeout(() => formContainer.classList.remove('ring-2', 'ring-brand-gold'), 1800);
       }
-
-      if (intentType === 'sample') {
-        if (sampleToggle && !sampleToggle.checked) {
-          sampleToggle.checked = true;
-          if (typeof window.toggleSampleFields === 'function') {
-            window.toggleSampleFields(true);
-          }
-        }
-        setTimeout(() => {
-          const addr = document.getElementById('sampleAddressInput');
-          if (addr) addr.focus();
-        }, 450);
-      } else if (intentType === 'eudr') {
+      if (intentType === 'eudr') {
         const eudrCheckbox = document.querySelector('input[name="certs"][value="EUDR Polygon"]');
         const brcgsCheckbox = document.querySelector('input[name="certs"][value="BRCGS / HACCP"]');
         if (eudrCheckbox) eudrCheckbox.checked = true;
